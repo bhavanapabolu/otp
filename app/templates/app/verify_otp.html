@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-image: radial-gradient(73% 147%, #EADFDF 59%, #ECE2DF 100%), radial-gradient(91% 146%, rgba(255,255,255,0.50) 47%, rgba(0,0,0,0.50) 100%);
+ background-blend-mode: screen;
+    }
+    .btn{
+        background-image: linear-gradient(to top, #4481eb 0%, #04befe 100%);
+        color:black;
+        padding:5px;
+        border-radius:6px;
+    }
+</style>
+<body>
+    <form method="POST">
+        {% csrf_token %}
+        <h2>Verify OTP</h2>
+        <label>Enter OTP:</label>
+        <input type="text" name="user_otp">
+        <button type="submit" class="btn">Verify</button>
+    </form>
+</body>
+</html>
